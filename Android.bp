@@ -8,6 +8,23 @@ soong_namespace {
     ],
 }
 
+package {
+    default_applicable_licenses: ["guacamole-unfree"],
+    default_public_source: "guacamole-muppets",
+    default_public_source_dirs: ["proprietary"],
+}
+
+license {
+    name: "guacamole-unfree",
+    license_kinds: ["unfree"],
+}
+
+public_source {
+    name: "guacamole-muppets",
+    git: "https://github.com/TheMuppets/proprietary_vendor_oneplus_guacamole",
+    commit: "d27958b092fe56888dcf17947f223f401678a467",
+}
+
 cc_prebuilt_library_shared {
     name: "audio.primary.msmnile_odm",
     stem: "audio.primary.msmnile",

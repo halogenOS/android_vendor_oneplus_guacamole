@@ -1,0 +1,5 @@
+# SPDX-FileCopyrightText: The halogenOS Project
+# SPDX-License-Identifier: Apache-2.0
+
+# fetch-public-sources places the files of the public sources declared in Android.bp.
+/proprietary/
